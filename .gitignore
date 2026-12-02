@@ -1,0 +1,11 @@
+/Outputs/
+/resources/app/qa/functional/
+/NocturneStudio_Editing_Fix.zip
+node_modules/
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+.env
+.env.local
+/.nocturne-fix-work/
